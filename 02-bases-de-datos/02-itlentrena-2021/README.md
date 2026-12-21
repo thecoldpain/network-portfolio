@@ -1,11 +1,13 @@
-# Base de datos – ITlentrena (2021)
+# Base de datos – ITIentrena (2021) – Grupo Republic of Gamers
 
-Proyecto de base de datos del Bachillerato Tecnológico en Informática (UTU – ITI), con modelo en MySQL Workbench y scripts SQL.
+Trabajo práctico obligatorio de la materia Base de Datos del Bachillerato Tecnológico en Informática (UTU – ITI).
 
-## Incluye
-- Modelo en MySQL Workbench.
-- Scripts SQL de creación y consultas.
-- Archivo de consultas `.qbquery`.
+## Contenido
+- `ITIentrena_Base_de_Datos_final.sql`: script SQL de creación de base y tablas.
+- `ITIentrena_MER_v3.png`: modelo entidad-relación conceptual (Usuario/Profesor/Alumno/Clase/Actividad deportiva).
+- `ITIentrena_tablas_v2.png`: modelo relacional en MySQL Workbench.
+- `ITIentrena_modelo.mwb`: archivo editable de MySQL Workbench.
+- `ITIentrena.qbquery`: archivo de consultas.
 
 ## Estado
 Proyecto académico finalizado (2021).
