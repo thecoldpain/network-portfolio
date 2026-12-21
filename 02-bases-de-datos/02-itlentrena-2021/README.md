@@ -1,6 +1,6 @@
 # Base de datos – ITIentrena (2021) – Grupo Republic of Gamers
 
-Trabajo práctico obligatorio de la materia Base de Datos del Bachillerato Tecnológico en Informática (UTU – ITI).
+Trabajo práctico obligatorio de la materia Base de Datos del segundo año de Bachillerato Tecnológico en Informática (UTU – ITI).
 
 ## Contenido
 - `ITIentrena_Base_de_Datos_final.sql`: script SQL de creación de base y tablas.
