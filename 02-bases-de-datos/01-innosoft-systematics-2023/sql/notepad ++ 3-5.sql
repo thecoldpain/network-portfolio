@@ -1,0 +1,17 @@
+/*Ejercicio 1*/
+SELECT P_ape, P_nom
+FROM `Estudiante`
+ORDER BY P_ape, P_nom DESC
+
+/*Ejercicio 2*/
+SELECT P_ape, P_nom
+FROM `ASISTE`, `Estudiante`
+WHERE ANIO=2023 AND turno='Matutino'
+
+/*Ejercicio 3*/
+SELECT P_ape, P_nom
+FROM `GRUPO_PROYECTO`
+WHERE ANIO=2021 AND turno='Matutino'
+ORDER BY CI_LIDER
+
+INSERT INTO `GRUPO_PROYECTO`(`CI_LIDER`, `CI_INTEGRANTE`, `ID`, `ANIO`, `FECHA`, `NOTA_ENTREGA_1`, `NOTA_ENTREGA_2`, `NOTA_ENTREGA_3`) VALUES (29537864,32316742,26312,2021,23-10-2021,9,11,10)

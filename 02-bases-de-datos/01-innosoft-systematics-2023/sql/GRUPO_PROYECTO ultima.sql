@@ -1,0 +1,75 @@
+-- phpMyAdmin SQL Dump
+-- version 4.9.5deb2
+-- https://www.phpmyadmin.net/
+--
+-- Servidor: localhost:3306
+-- Tiempo de generación: 10-05-2023 a las 23:25:00
+-- Versión del servidor: 8.0.28-0ubuntu0.20.04.3
+-- Versión de PHP: 7.4.3
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET AUTOCOMMIT = 0;
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Base de datos: `suarez_villagran`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `GRUPO_PROYECTO`
+--
+
+CREATE TABLE `GRUPO_PROYECTO` (
+  `CI_LIDER` int NOT NULL,
+  `CI_INTEGRANTE` int NOT NULL,
+  `ID` int NOT NULL,
+  `ANIO` int NOT NULL,
+  `FECHA` date NOT NULL,
+  `NOTA_ENTREGA_1` int DEFAULT NULL,
+  `NOTA_ENTREGA_2` int DEFAULT NULL,
+  `NOTA_ENTREGA_3` int DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Volcado de datos para la tabla `GRUPO_PROYECTO`
+--
+
+INSERT INTO `GRUPO_PROYECTO` (`CI_LIDER`, `CI_INTEGRANTE`, `ID`, `ANIO`, `FECHA`, `NOTA_ENTREGA_1`, `NOTA_ENTREGA_2`, `NOTA_ENTREGA_3`) VALUES
+(79872315, 52737426, 12345, 2021, '2021-10-12', NULL, NULL, NULL);
+
+--
+-- Índices para tablas volcadas
+--
+
+--
+-- Indices de la tabla `GRUPO_PROYECTO`
+--
+ALTER TABLE `GRUPO_PROYECTO`
+  ADD PRIMARY KEY (`CI_LIDER`,`CI_INTEGRANTE`,`ID`,`ANIO`),
+  ADD KEY `FK_3` (`CI_LIDER`,`ID`,`ANIO`),
+  ADD KEY `FK_4` (`CI_INTEGRANTE`,`ID`,`ANIO`);
+
+--
+-- Restricciones para tablas volcadas
+--
+
+--
+-- Filtros para la tabla `GRUPO_PROYECTO`
+--
+ALTER TABLE `GRUPO_PROYECTO`
+  ADD CONSTRAINT `FK_3` FOREIGN KEY (`CI_LIDER`,`ID`,`ANIO`) REFERENCES `ASISTE` (`CI`, `ID_CURSO`, `ANIO`) ON DELETE RESTRICT ON UPDATE RESTRICT,
+  ADD CONSTRAINT `FK_4` FOREIGN KEY (`CI_INTEGRANTE`,`ID`,`ANIO`) REFERENCES `ASISTE` (`CI`, `ID_CURSO`, `ANIO`) ON DELETE RESTRICT ON UPDATE RESTRICT;
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
