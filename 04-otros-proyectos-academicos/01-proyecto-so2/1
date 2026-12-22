@@ -1,0 +1,36 @@
+#!/bin/bash
+DIA=$(date +%Y-%M-%D+%H)
+CEL=09$CEL
+while true
+do	
+read -p"ingrese el telefono del cliente: " CEL
+if echo $CEL|egrep -x "09[ 0-9 ]{7}"
+"09[ 0-9 ]{7}"	
+then
+echo ERROR
+else break
+fi 
+done
+
+	
+while true
+do	
+read -p "ingrese el codigo del combo: " COMB
+if echo 
+
+
+
+
+read -p "ingrese cantidad" CAN
+if
+	[ -z "$TEL" ]||[ -z "$COD_COMB" ]||[ -z"CAN" ]
+then
+echo "la variable no puede quedar vacia"
+else
+echo"ha sido registrado su pedido"
+break
+fi
+done
+TOTAL=$[CAN*COMB]
+echo $DIA:$TEL:$COMB:$TOTAL
+echo $COD_COM:$DIA:$CAN:$PRECIO

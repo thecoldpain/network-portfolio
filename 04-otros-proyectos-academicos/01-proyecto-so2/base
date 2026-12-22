@@ -1,0 +1,15 @@
+#/bin/bash
+
+echo hola $USER
+
+echo hoy es $(date +%A)
+read -p " ingrese un entero. " Ent1
+echo Usted ingreso $Ent1
+
+A=$ [$Ent1*5]
+echo $A $(($Ent1+100))
+	
+:x
+
+
+

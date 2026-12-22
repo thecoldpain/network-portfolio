@@ -1,0 +1,8 @@
+#100 1-bebida chica y papas fritas mediano                                $350
+#200 2-bebida mediana y dos hamburguesas con queso                        $550
+#300 3-lata de cerveza grande y medio metro pizza jamon y queso           $500
+#400 4-bebida grande, un metro de pizza muzza y un faina                  $650
+#500 5-bebida grande, medio metro de figazza y medio metro de pizza comun $800
+------------------------------------------------------------------------------
+
+
